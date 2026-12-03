@@ -5,14 +5,14 @@
     "name": "Hadlich Labs",
     "legalName": "Hadlich Labs, LLC",
     "title": "Hadlich Labs - Agentic, Safety-Critical, and High-Scale Systems",
-    "description": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems, embedded platforms, automated security scanning, and distributed performance.",
+    "description": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems, embedded platforms, applied security engineering, and distributed performance.",
     "location": "Seattle, WA",
     "email": "info@hadlichlabs.ai"
   },
   "hero": {
     "eyebrow": "Seattle, WA / Systems Engineering & Advisory",
     "headline": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems.",
-    "lead": "Hadlich Labs focuses on embedded platforms, automated security scanning, agentic LLM workflows, and high-scale distributed performance.",
+    "lead": "Hadlich Labs focuses on embedded platforms, applied security engineering, agentic LLM workflows, and high-scale distributed performance.",
     "primaryCta": {
       "label": "info@hadlichlabs.ai",
       "href": "mailto:info@hadlichlabs.ai"
@@ -29,9 +29,9 @@
       "tags": ["0-to-1 Systems", "RTOS & Linux BSP", "Device Drivers", "FPGAs & SoCs"]
     },
     {
-      "title": "Security Scanning, Safety & LLMs",
-      "description": "Automated security scanning (CodeQL, Fortify, STIG), DO-178B/C certification readiness, FMEA, and LLM-assisted workflows for code review, compliance, and audit coverage.",
-      "tags": ["Security Scanning", "LLM Workflows", "DO-178B/C & STIG", "FMEA"]
+      "title": "Applied Security, Safety & LLMs",
+      "description": "Applied security engineering (CodeQL, Fortify, STIG), DO-178B/C certification readiness, FMEA, and LLM-assisted workflows for code review, compliance, and audit coverage.",
+      "tags": ["Applied Security", "LLM Workflows", "DO-178B/C & STIG", "FMEA"]
     },
     {
       "title": "Performance & Distributed Systems",
@@ -49,7 +49,7 @@
       },
       {
         "title": "Security & Certification Readiness",
-        "description": "Automated code scanning pipelines, FMEA, audit preparation, and LLM-assisted compliance workflows."
+        "description": "Applied security engineering, FMEA, audit preparation, and LLM-assisted compliance workflows."
       },
       {
         "title": "Engineering Organization Advisory",

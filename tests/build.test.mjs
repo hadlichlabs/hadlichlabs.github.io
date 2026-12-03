@@ -62,6 +62,8 @@ function runTests() {
     "vendor-agnostic",
     "bespoke",
     "leverage",
+    "security scanning",
+    "code scanning",
   ]) {
     assert.ok(!html.toLowerCase().includes(banned), `Unexpected content: ${banned}`);
   }
@@ -77,7 +79,8 @@ function runTests() {
     "technically complex",
     "highly matrixed organizations",
     "0-to-1",
-    "Security Scanning",
+    "Applied Security",
+    "applied security engineering",
     "LLM",
     "Performance",
     "6 Degrees",
