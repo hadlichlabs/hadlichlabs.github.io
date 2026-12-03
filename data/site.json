@@ -30,8 +30,8 @@
     },
     {
       "title": "Applied Security, Safety & LLMs",
-      "description": "Applied security engineering (CodeQL, Fortify, STIG), DO-178B/C certification readiness, FMEA, and LLM-assisted workflows for code review, compliance, and audit coverage.",
-      "tags": ["Applied Security", "LLM Workflows", "DO-178B/C & STIG", "FMEA"]
+      "description": "Applied security engineering (CodeQL, Fortify, STIG Compliance), DO-178B/C certification readiness, FMEA, and LLM-assisted workflows for code review, compliance, and audit coverage.",
+      "tags": ["Applied Security", "LLM Workflows", "DO-178B/C & STIG Compliance", "FMEA"]
     },
     {
       "title": "Performance & Distributed Systems",
