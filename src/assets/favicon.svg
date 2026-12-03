@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<svg viewBox="0 0 2000 2000" width="2000.0000000000005" height="2000.0000000000002" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" enable-background="new 0 0 1999.44 1999.44" version="1.1" xml:space="preserve">
+ <title>Hadlich Labs Logo</title>
+ <style type="text/css">.st0{fill:#280446;}
+	.st1{fill:#BEBDBC;}
+	.st2{fill:#0A0C10;}
+	.st3{fill:url(#SVGID_1_);}
+	.st4{fill:url(#SVGID_00000143607261624253875540000016335528817763189912_);}
+	.st5{fill:#1B0433;}
+	.st6{fill:#040404;}
+	.st7{fill:url(#SVGID_00000077284440579070066710000001077077951787655597_);}
+	.st8{fill:url(#SVGID_00000118359661880333018090000014955431715695310261_);}
+	.st9{fill:#FA0CFF;}
+	.st10{fill:#330160;}
+	.st11{fill:#2C0A40;}
+	.st12{fill:#C69FFB;}
+	.st13{fill:url(#SVGID_00000114780101214521982550000017255324057592682891_);}
+	.st14{fill:#BD24F9;}</style>
+ <defs>
+  <linearGradient id="svg_25" x1="0" x2="0" y1="0.3" y2="0.91">
+   <stop id="jq_stop_5736" offset="0" stop-color="#ff00ff"/>
+   <stop id="jq_stop_5838" offset="1" stop-color="#ff0000"/>
+  </linearGradient>
+ </defs>
+ <g class="layer">
+  <title>Layer 1</title>
+  <g id="svg_1">
+   <rect class="st0" fill="#007fff" height="2000" id="svg_2" width="2000" x="0" y="0"/>
+   <linearGradient gradientTransform="translate(-108 0) translate(-1080 0) translate(1080 0) translate(108 0) translate(11 0) translate(-68 0) translate(0.683279 1.0534) scale(1 1) translate(-0.683279 -1.0534) translate(0 0) scale(0.8075 1) translate(0 0)" gradientUnits="userSpaceOnUse" id="SVGID_1_" x1="939.42" x2="939.42" y1="1258.24" y2="1190.61">
+    <stop offset="0.35" stop-color="#260246"/>
+    <stop offset="0.58" stop-color="#260246"/>
+   </linearGradient>
+   <linearGradient gradientTransform="translate(-108 0) translate(-1080 0) translate(1080 0) translate(108 0) translate(11 0) translate(-68 0) translate(0.683279 1.0534) scale(1 1) translate(-0.683279 -1.0534) translate(0 0) scale(0.8075 1) translate(0 0)" id="SVGID_00000183963015777451212460000006697969643718004612_" x1="0.5" x2="0.5" y1="1" y2="0">
+    <stop offset="0.35" stop-color="#260246"/>
+    <stop offset="0.58" stop-color="#260246"/>
+   </linearGradient>
+   <linearGradient gradientTransform="translate(-108 0) translate(-1080 0) translate(1080 0) translate(108 0) translate(11 0) translate(-68 0) translate(0.683279 1.0534) scale(1 1) translate(-0.683279 -1.0534) translate(0 0) scale(0.8075 1) translate(0 0)" id="SVGID_00000154413480505143097770000015671843521480719490_" x1="0.5" x2="0.5" y1="1" y2="0">
+    <stop offset="0.13" stop-color="#FD01FA"/>
+    <stop offset="0.14" stop-color="#F909FB"/>
+    <stop offset="0.18" stop-color="#E927FC"/>
+    <stop offset="0.21" stop-color="#DD3DFE"/>
+    <stop offset="0.25" stop-color="#D64BFF"/>
+    <stop offset="0.28" stop-color="#D44FFF"/>
+    <stop offset="0.51" stop-color="#CF77FE"/>
+    <stop offset="0.75" stop-color="#CB99FC"/>
+    <stop offset="0.87" stop-color="#C9A6FC"/>
+   </linearGradient>
+   <linearGradient gradientTransform="translate(-108 0) translate(-1080 0) translate(1080 0) translate(108 0) translate(11 0) translate(-68 0) translate(0.683279 1.0534) scale(1 1) translate(-0.683279 -1.0534) translate(0 0) scale(0.8075 1) translate(0 0)" id="SVGID_00000031916138094369914320000005265374656768512929_" x1="0.5" x2="0.5" y1="1" y2="0">
+    <stop offset="0.48" stop-color="#BD08FE"/>
+    <stop offset="0.49" stop-color="#BA08FB"/>
+    <stop offset="0.71" stop-color="#9903D9"/>
+    <stop offset="0.83" stop-color="#8D01CC"/>
+   </linearGradient>
+   <linearGradient gradientTransform="translate(-108 0) translate(-1080 0) translate(1080 0) translate(108 0) translate(11 0) translate(-68 0) translate(0.683279 1.0534) scale(1 1) translate(-0.683279 -1.0534) translate(0 0) scale(0.8075 1) translate(0 0)" id="SVGID_00000049212761230539057030000001256661170741227437_" x1="0.5" x2="0.5" y1="1" y2="0">
+    <stop offset="0.04" stop-color="#250247" stop-opacity="0"/>
+    <stop offset="0.87" stop-color="#250247"/>
+   </linearGradient>
+   <g id="svg_20">
+    <path class="st1" d="m932.53,417l-26.47,0l-209.68,0l0,113.39l103.54,0.59c-0.33,173.05 38.03,378.32 -296.14,649.34l-9.7,9.53l0,233.82l17.38,6.35c209.95,76.78 360.18,109.09 400.44,117.05l87.73,126.23l90.89,-126.07c39.87,-7.16 82.71,-17.37 125.14,-28.82c42.43,-11.45 137.9,-40.84 188.99,-58.25c51.09,-17.41 84.88,-30.16 85.08,-30.23l17.12,-6.46l0,-232.03l-10.07,-7.95c-342.83,-304.25 -296.83,-479.11 -296.4,-653.1l104.17,0l0,-113.39l-26.47,0l-209.69,0l-135.86,0z" id="svg_3"/>
+    <path class="st2" d="m921.73,1258.21c-3.53,0.42 -6.97,-3.09 -7.35,-9.14l-3.42,7.28l-38.83,65.8l-31,78.05l81.54,-129.55l11.78,0l0,-29.96c-0.01,0 -7.45,16.9 -12.72,17.52z" id="svg_4"/>
+    <path class="st3" d="m921.73,1258.21c5.27,-0.62 12.71,-17.52 12.71,-17.52l11.92,-22.48c-1.53,-9.02 -3.04,-18.24 -4.51,-27.6l-27.48,58.46c0.39,6.05 3.83,9.56 7.36,9.14z" id="svg_5"/>
+    <path d="m1069.99,1240.77l11.55,19.45l10.81,-5.41l-31.13,-65.66c-1.39,7.83 -2.82,15.75 -4.28,23.7l13.05,27.92z" fill="url(#SVGID_00000183963015777451212460000006697969643718004612_)" id="svg_6"/>
+    <polygon class="st2" cx="0.77" id="svg_7" points="1092.3520914912224,1254.8199462890625 1081.5420328974724,1260.22998046875 1069.9919840693474,1240.77001953125 1069.9919840693474,1270.6500244140625 1079.9519450068474,1270.6500244140625 1143.0120036005974,1367.489990234375 1161.3721110224724,1370.2900390625 1131.6118571162224,1322.8499755859375 1092.8618571162224,1255.8900146484375 "/>
+    <path class="st5" d="m1009.54,1364.7l17.42,1.95c2.83,-14.17 6.18,-30.84 9.8,-49.03l-27.22,47.08z" id="svg_8"/>
+    <path class="st5" d="m962.66,1304.22c5.18,24.9 9.94,45.94 13.56,61.56l21.47,-7.12l-35.03,-54.44z" id="svg_9"/>
+    <path class="st6" d="m824.6,533.34l349.33,-0.59c0,0 0,86.5 0,147.42s-4.42,278.81 306.46,524.1l0,200.9c0,0 -238.56,89.98 -405.28,117.89l-75.45,104.71l-72.41,-104.71c0,0 -162.56,-28.6 -406.7,-117.89l0,-201.59c0,0 174.69,-131.95 245.54,-272.05c70.85,-140.1 56.05,-243.95 58.4,-253.36l0.11,-144.83z" id="svg_10"/>
+    <rect class="st6" height="60.45" id="svg_11" width="183.23" x="722.84" y="443.46"/>
+    <rect class="st6" height="60.45" id="svg_12" width="183.23" x="1094.87" y="443.46"/>
+    <path d="m1095.88,585.54l-191.68,0c-2.33,181.13 6.51,251.85 -71.15,375.98c-77.66,124.13 -196.01,240.66 -237.87,277.63l0,142.3c0,0 123.47,-53.01 276.93,-59.29l38.83,-65.8l3.42,-7.28l27.48,-58.46c-5.61,-35.92 -10.59,-74.09 -13.93,-112.37c-13.49,-130.68 72.29,-251.98 72.36,-252.05c0.07,-0.07 81.07,193.01 70.54,271.22c-10.53,78.21 -5.48,62.09 -11.41,95.54l32.94,61.87l0.5,1.07l38.75,66.97c161.14,7.67 279.72,58.59 279.72,58.59l-4.29,-142.35c-48.06,-42.68 -164.14,-155.64 -240.54,-277.98c-76.39,-122.34 -66.36,-203.25 -70.61,-375.59l0.01,0z" fill="url(#SVGID_00000154413480505143097770000015671843521480719490_)" id="svg_13"/>
+    <path d="m964.92,1418.85l-24.94,43.89c14.81,49.63 60.18,129.85 60.25,129.8c0.07,-0.05 44.3,-80.48 59.37,-129.65l-23.85,-44.04l-70.83,0z" fill="url(#svg_25)" id="svg_14"/>
+    <path class="st9" d="m957.43,1295.41l5.67,8.81l-17.12,-86.41l-15.42,22.86l4.31,38.48l-54.87,88.82l6.51,98.82c48.57,-74.96 71.62,-91.78 83.28,-99.49l6.86,-1.52c-3.62,-15.62 -8.38,-36.66 -13.56,-61.56l-5.67,-8.81l0.01,0z" fill="#357554" id="svg_15"/>
+    <path class="st9" d="m1070,1240.77l-15.07,-22.74c-6.6,35.98 -11.79,67.55 -18.17,99.6c-3.62,18.19 -6.97,34.68 -9.8,48.85l2.67,0.55c14.61,6.26 84.39,98.74 84.39,98.74l5.4,-98.16l-54.3,-88.44l4.88,-38.39l0,-0.01z" id="svg_16"/>
+    <path class="st10" d="m1051.44,1240.77l20.76,-114.97c30.82,-167.02 -71.79,-299.57 -71.72,-299.56c0.08,0.01 -103.64,133.68 -73.28,298.65l22.6,116.12l38.76,212.03l23.72,0l39.16,-212.28l0.01,0.01l-0.01,0z" id="svg_17"/>
+    <circle class="st14" cx="1000" cy="1043.52" id="svg_22" r="51"/>
+   </g>
+  </g>
+  <line fill="none" id="svg_27" transform="matrix(1 0 0 1 0 0)" x1="946.65" x2="1095.34" y1="1218.17" y2="1224.04"/>
+ </g>
+</svg>
