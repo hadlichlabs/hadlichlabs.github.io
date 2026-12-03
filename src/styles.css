@@ -247,7 +247,7 @@ button:focus-visible {
   line-height: 1.1;
   letter-spacing: -0.032em;
   color: var(--ink);
-  max-width: 18ch;
+  max-width: 21ch;
 }
 
 .hero-lead {

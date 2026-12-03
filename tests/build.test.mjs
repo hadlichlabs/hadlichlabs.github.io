@@ -48,15 +48,19 @@ function runTests() {
 
   assert.ok(gzipBytes < 20 * 1024, `Estimated wire transfer too large: ${gzipBytes} bytes`);
 
-  for (const banned of ["wsimg.com", "vimeo.com", "recaptcha", "fonts.googleapis.com", "tiktok.com"]) {
-    assert.ok(!html.toLowerCase().includes(banned), `Unexpected third-party dependency: ${banned}`);
+  for (const banned of ["wsimg.com", "vimeo.com", "recaptcha", "fonts.googleapis.com", "tiktok.com", "prime air"]) {
+    assert.ok(!html.toLowerCase().includes(banned), `Unexpected content: ${banned}`);
   }
 
   for (const required of [
     "Hadlich Labs",
-    "Embedded",
-    "Security",
-    "Distributed Systems",
+    "0-to-1",
+    "Security Scanning",
+    "LLM",
+    "Performance",
+    "6 degrees total",
+    "3 Master of Science",
+    "Amazon",
     "mailto:info@hadlichlabs.ai",
     "https://github.com/hadlichlabs",
     "https://www.linkedin.com/company/hadlich-labs",
