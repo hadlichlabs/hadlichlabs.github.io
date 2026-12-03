@@ -12,7 +12,7 @@
   "hero": {
     "eyebrow": "Seattle, WA / Systems Engineering & Advisory",
     "headline": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems.",
-    "lead": "An independent engineering studio focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, agentic LLM workflows, and distributed performance.",
+    "lead": "Hadlich Labs focuses on embedded platforms, automated security scanning, agentic LLM workflows, and high-scale distributed performance.",
     "primaryCta": {
       "label": "info@hadlichlabs.ai",
       "href": "mailto:info@hadlichlabs.ai"
@@ -40,37 +40,37 @@
     }
   ],
   "advisory": {
-    "title": "Independent advisory, built for the long term",
-    "status": "Currently operating in a limited capacity alongside full-time engineering leadership commitments. Selective future advisory inquiries, technical collaborations, and introductions are welcome by email.",
+    "title": "Advisory & Inquiries",
+    "status": "Hadlich Labs currently operates in a limited capacity alongside full-time engineering leadership commitments. Future advisory inquiries, technical discussions, and introductions are welcome by email.",
     "areas": [
       {
-        "title": "0-to-1 Architecture & Performance",
-        "description": "Design and performance reviews for high-ambiguity embedded, agentic, and distributed systems."
+        "title": "Architecture & Performance Reviews",
+        "description": "Technical design reviews, bottleneck analysis, and scaling plans for embedded, cloud, and distributed platforms."
       },
       {
-        "title": "Security, Safety & Agentic Audits",
-        "description": "Automated security scanning, certification prep, and agentic LLM review workflows."
+        "title": "Security & Certification Readiness",
+        "description": "Automated code scanning pipelines, FMEA, audit preparation, and LLM-assisted compliance workflows."
       },
       {
-        "title": "Engineering Leadership Advisory",
-        "description": "Technical roadmapping, release execution, and scaling hardware and software teams."
+        "title": "Engineering Organization Advisory",
+        "description": "Technical roadmapping, cross-org execution in matrixed environments, and release discipline for hardware and software teams."
       }
     ]
   },
   "background": {
-    "summary": "Backed by 15+ years of experience building 0-to-1 systems in high-ambiguity environments and leading engineering organizations across Google, Microsoft, and Amazon, alongside startup executive experience as a VP of Software.",
+    "summary": "15+ years delivering technically complex software and hardware systems across Google, Microsoft, and Amazon, alongside startup executive experience as a VP of Software. Experienced leading 0-to-1 initiatives in high-ambiguity environments and aligning execution across highly matrixed organizations.",
     "credentials": [
       {
         "label": "Google, Microsoft, Amazon",
-        "detail": "Led 0-to-1 systems and engineering orgs from 10 to 50+ people, plus startup VP of Software."
+        "detail": "Led engineering organizations of 10 to 50+ people across cloud, platform, and embedded systems."
       },
       {
         "label": "6 Degrees (3 Master's)",
-        "detail": "3 M.S. degrees from the University of Washington (Applied Math, CS, EE) and 3 B.S. degrees from UND."
+        "detail": "3 M.S. degrees from the University of Washington (Applied Math, Computer Science, Electrical Engineering) and 3 B.S. degrees from UND."
       },
       {
-        "label": "Direct Principal Work",
-        "detail": "Vendor-agnostic technical depth from custom silicon and security scanning to cloud scale."
+        "label": "Hands-On Systems Depth",
+        "detail": "Direct engineering work spanning custom silicon, firmware, automated security scanning, and large-scale distributed systems."
       }
     ],
     "url": "https://granthadlich.com",

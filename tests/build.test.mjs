@@ -58,14 +58,24 @@ function runTests() {
     "rockwell collins",
     "bae systems",
     "founded by",
+    "built for the long term",
+    "vendor-agnostic",
+    "bespoke",
+    "leverage",
   ]) {
     assert.ok(!html.toLowerCase().includes(banned), `Unexpected content: ${banned}`);
   }
+
+  const bgSection = html.split('id="background"')[1].split("</section>")[0];
+  const zeroToOneInBg = (bgSection.match(/0-to-1/g) || []).length;
+  assert.strictEqual(zeroToOneInBg, 1, `Expected exactly one 0-to-1 mention in Background, got ${zeroToOneInBg}`);
 
   for (const required of [
     "Hadlich Labs",
     "cutting-edge and agentic high-scale platforms",
     "safety-critical systems",
+    "technically complex",
+    "highly matrixed organizations",
     "0-to-1",
     "Security Scanning",
     "LLM",
