@@ -80,6 +80,10 @@ ${item.tags.map((tag) => `            <li class="tag">${escapeHtml(tag)}</li>`).
     )
     .join("\n");
 
+  const analyticsScript = site.cloudflareAnalyticsToken
+    ? `\n  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: site.cloudflareAnalyticsToken })}'></script>`
+    : "";
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -219,7 +223,7 @@ ${credsHtml}
     </div>
   </footer>
 
-  <script>${THEME_TOGGLE_SCRIPT}</script>
+  <script>${THEME_TOGGLE_SCRIPT}</script>${analyticsScript}
 </body>
 </html>
 `;

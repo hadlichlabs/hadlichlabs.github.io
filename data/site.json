@@ -7,7 +7,8 @@
     "title": "Hadlich Labs - Agentic, Safety-Critical, and High-Scale Systems",
     "description": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems, embedded platforms, applied security engineering, and distributed performance.",
     "location": "Seattle, WA",
-    "email": "info@hadlichlabs.ai"
+    "email": "info@hadlichlabs.ai",
+    "cloudflareAnalyticsToken": "492b13eb9a67487c89419b2fc9764a4f"
   },
   "hero": {
     "eyebrow": "Seattle, WA / Systems Engineering & Advisory",

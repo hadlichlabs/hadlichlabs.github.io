@@ -92,6 +92,8 @@ function runTests() {
     "https://x.com/hadlichlabs",
     "https://granthadlich.com",
     'id="theme-toggle"',
+    "https://static.cloudflareinsights.com/beacon.min.js",
+    "492b13eb9a67487c89419b2fc9764a4f",
   ]) {
     assert.ok(html.includes(required), `Missing expected content: ${required}`);
   }
