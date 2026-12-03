@@ -48,7 +48,7 @@ function runTests() {
 
   assert.ok(gzipBytes < 20 * 1024, `Estimated wire transfer too large: ${gzipBytes} bytes`);
 
-  for (const banned of ["wsimg.com", "vimeo.com", "recaptcha", "fonts.googleapis.com", "tiktok.com", "prime air"]) {
+  for (const banned of ["wsimg.com", "vimeo.com", "recaptcha", "fonts.googleapis.com", "tiktok.com", "prime air", "rockwell collins", "bae systems"]) {
     assert.ok(!html.toLowerCase().includes(banned), `Unexpected content: ${banned}`);
   }
 
@@ -58,9 +58,9 @@ function runTests() {
     "Security Scanning",
     "LLM",
     "Performance",
-    "6 degrees total",
-    "3 Master of Science",
-    "Amazon",
+    "6 Degrees",
+    "3 M.S.",
+    "Google, Microsoft, Amazon",
     "mailto:info@hadlichlabs.ai",
     "https://github.com/hadlichlabs",
     "https://www.linkedin.com/company/hadlich-labs",

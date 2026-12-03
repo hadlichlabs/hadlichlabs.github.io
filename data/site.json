@@ -5,7 +5,7 @@
     "name": "Hadlich Labs",
     "legalName": "Hadlich Labs, LLC",
     "title": "Hadlich Labs - Embedded, Security, AI, and Distributed Systems",
-    "description": "Independent engineering practice founded by Grant Hadlich, focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, LLM workflows, and distributed performance.",
+    "description": "Independent engineering studio founded by Grant Hadlich, focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, LLM workflows, and distributed performance.",
     "location": "Seattle, WA",
     "email": "info@hadlichlabs.ai"
   },
@@ -59,7 +59,21 @@
   },
   "founder": {
     "name": "Grant Hadlich",
-    "bio": "Grant Hadlich brings 15+ years of experience building 0-to-1 systems in high-ambiguity environments and leading engineering organizations across Google, Ossia, Microsoft, Amazon, BAE Systems, and Rockwell Collins. He holds 6 degrees total, including 3 Master of Science degrees from the University of Washington (Applied and Computational Mathematics, Computer Science, Electrical Engineering) and 3 Bachelor of Science degrees from the University of North Dakota.",
+    "bio": "Founded by Grant Hadlich, an engineering leader with 15+ years of experience building 0-to-1 systems in high-ambiguity environments and leading teams across Google, Microsoft, and Amazon, alongside startup executive experience as a VP of Software.",
+    "credentials": [
+      {
+        "label": "Google, Microsoft, Amazon",
+        "detail": "Led 0-to-1 systems and engineering orgs from 10 to 50+ people, plus startup VP of Software."
+      },
+      {
+        "label": "6 Degrees (3 Master's)",
+        "detail": "3 M.S. degrees from the University of Washington (Applied Math, CS, EE) and 3 B.S. degrees from UND."
+      },
+      {
+        "label": "Direct Principal Work",
+        "detail": "Vendor-agnostic technical depth from custom silicon and security scanning to cloud scale."
+      }
+    ],
     "url": "https://granthadlich.com",
     "linkLabel": "granthadlich.com"
   },

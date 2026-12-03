@@ -76,6 +76,15 @@ ${item.tags.map((tag) => `            <li class="tag">${escapeHtml(tag)}</li>`).
     )
     .join("\n");
 
+  const founderCredsHtml = (founder.credentials || [])
+    .map(
+      (item) => `          <div class="founder-cred">
+            <h3>${escapeHtml(item.label)}</h3>
+            <p>${escapeHtml(item.detail)}</p>
+          </div>`
+    )
+    .join("\n");
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -167,9 +176,12 @@ ${advisoryHtml}
     <section id="founder" class="section" aria-labelledby="founder-heading">
       <h2 id="founder-heading" class="section-heading">Founder</h2>
       <div class="founder-card">
-        <p>${escapeHtml(founder.bio)}</p>
+        <p class="founder-bio">${escapeHtml(founder.bio)}</p>
+        <div class="founder-creds">
+${founderCredsHtml}
+        </div>
         <a class="founder-link" href="${escapeHtml(founder.url)}" target="_blank" rel="noopener noreferrer">
-          <span>View full background at ${escapeHtml(founder.linkLabel)}</span>
+          <span>Full career history at ${escapeHtml(founder.linkLabel)}</span>
           ${ICONS.external}
         </a>
       </div>
