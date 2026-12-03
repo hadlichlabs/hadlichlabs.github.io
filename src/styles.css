@@ -242,12 +242,12 @@ button:focus-visible {
 
 .hero-headline {
   margin: 0;
-  font-size: clamp(2.1rem, 4.6vw, 3.1rem);
+  font-size: clamp(1.9rem, 4.1vw, 2.75rem);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.032em;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
   color: var(--ink);
-  max-width: 21ch;
+  max-width: 24ch;
 }
 
 .hero-lead {

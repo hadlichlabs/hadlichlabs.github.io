@@ -31,7 +31,7 @@ const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('hl-theme'
 const THEME_TOGGLE_SCRIPT = `(function(){var btn=document.getElementById('theme-toggle');if(!btn)return;function isLight(){return document.documentElement.getAttribute('data-theme')==='light';}function sync(){var l=isLight();btn.setAttribute('aria-pressed',String(!l));btn.setAttribute('aria-label',l?'Switch to dark theme':'Switch to light theme');btn.title=l?'Switch to dark mode':'Switch to light mode';}sync();btn.addEventListener('click',function(){var next=isLight()?'dark':'light';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('hl-theme',next);}catch(e){}sync();});})();`;
 
 function renderIndex(data) {
-  const { site, hero, focusAreas, advisory, founder, links } = data;
+  const { site, hero, focusAreas, advisory, background, links } = data;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -41,11 +41,6 @@ function renderIndex(data) {
     url: site.url,
     logo: `${site.url}/assets/og-logo.png`,
     email: `mailto:${site.email}`,
-    founder: {
-      "@type": "Person",
-      name: founder.name,
-      url: founder.url,
-    },
     address: {
       "@type": "PostalAddress",
       addressLocality: "Seattle",
@@ -76,7 +71,7 @@ ${item.tags.map((tag) => `            <li class="tag">${escapeHtml(tag)}</li>`).
     )
     .join("\n");
 
-  const founderCredsHtml = (founder.credentials || [])
+  const credsHtml = (background.credentials || [])
     .map(
       (item) => `          <div class="founder-cred">
             <h3>${escapeHtml(item.label)}</h3>
@@ -121,7 +116,7 @@ ${item.tags.map((tag) => `            <li class="tag">${escapeHtml(tag)}</li>`).
         <div class="nav-links">
           <a href="#focus">Focus</a>
           <a href="#advisory">Advisory</a>
-          <a href="#founder">Founder</a>
+          <a href="#background">Background</a>
           <a href="#contact">Contact</a>
         </div>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
@@ -173,15 +168,15 @@ ${advisoryHtml}
       </div>
     </section>
 
-    <section id="founder" class="section" aria-labelledby="founder-heading">
-      <h2 id="founder-heading" class="section-heading">Founder</h2>
+    <section id="background" class="section" aria-labelledby="background-heading">
+      <h2 id="background-heading" class="section-heading">Background</h2>
       <div class="founder-card">
-        <p class="founder-bio">${escapeHtml(founder.bio)}</p>
+        <p class="founder-bio">${escapeHtml(background.summary)}</p>
         <div class="founder-creds">
-${founderCredsHtml}
+${credsHtml}
         </div>
-        <a class="founder-link" href="${escapeHtml(founder.url)}" target="_blank" rel="noopener noreferrer">
-          <span>Full career history at ${escapeHtml(founder.linkLabel)}</span>
+        <a class="founder-link" href="${escapeHtml(background.url)}" target="_blank" rel="noopener noreferrer">
+          <span>Full career history at ${escapeHtml(background.linkLabel)}</span>
           ${ICONS.external}
         </a>
       </div>
@@ -206,7 +201,7 @@ ${founderCredsHtml}
           ${ICONS.x}
           <span>X (@hadlichlabs)</span>
         </a>
-        <a class="social-pill" href="${escapeHtml(links.founder)}" target="_blank" rel="noopener noreferrer">
+        <a class="social-pill" href="${escapeHtml(links.site)}" target="_blank" rel="noopener noreferrer">
           ${ICONS.external}
           <span>granthadlich.com</span>
         </a>

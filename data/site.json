@@ -4,21 +4,21 @@
     "url": "https://hadlichlabs.ai",
     "name": "Hadlich Labs",
     "legalName": "Hadlich Labs, LLC",
-    "title": "Hadlich Labs - Embedded, Security, AI, and Distributed Systems",
-    "description": "Independent engineering studio founded by Grant Hadlich, focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, LLM workflows, and distributed performance.",
+    "title": "Hadlich Labs - Agentic, Safety-Critical, and High-Scale Systems",
+    "description": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems, embedded platforms, automated security scanning, and distributed performance.",
     "location": "Seattle, WA",
     "email": "info@hadlichlabs.ai"
   },
   "hero": {
     "eyebrow": "Seattle, WA / Systems Engineering & Advisory",
-    "headline": "Systems engineering for performance, security, AI, and safety-critical platforms.",
-    "lead": "Hadlich Labs is an independent engineering studio founded by Grant Hadlich, focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, LLM workflows, and distributed performance.",
+    "headline": "Systems engineering for cutting-edge and agentic high-scale platforms, including safety-critical systems.",
+    "lead": "An independent engineering studio focused on 0-to-1 high-ambiguity systems, embedded platforms, automated security scanning, agentic LLM workflows, and distributed performance.",
     "primaryCta": {
       "label": "info@hadlichlabs.ai",
       "href": "mailto:info@hadlichlabs.ai"
     },
     "secondaryCta": {
-      "label": "Founder background",
+      "label": "granthadlich.com",
       "href": "https://granthadlich.com"
     }
   },
@@ -45,11 +45,11 @@
     "areas": [
       {
         "title": "0-to-1 Architecture & Performance",
-        "description": "Design and performance reviews for high-ambiguity embedded, cloud, and distributed systems."
+        "description": "Design and performance reviews for high-ambiguity embedded, agentic, and distributed systems."
       },
       {
-        "title": "Security, Safety & LLM Audits",
-        "description": "Automated security scanning, certification prep, and LLM-assisted review workflows."
+        "title": "Security, Safety & Agentic Audits",
+        "description": "Automated security scanning, certification prep, and agentic LLM review workflows."
       },
       {
         "title": "Engineering Leadership Advisory",
@@ -57,9 +57,8 @@
       }
     ]
   },
-  "founder": {
-    "name": "Grant Hadlich",
-    "bio": "Founded by Grant Hadlich, an engineering leader with 15+ years of experience building 0-to-1 systems in high-ambiguity environments and leading teams across Google, Microsoft, and Amazon, alongside startup executive experience as a VP of Software.",
+  "background": {
+    "summary": "Backed by 15+ years of experience building 0-to-1 systems in high-ambiguity environments and leading engineering organizations across Google, Microsoft, and Amazon, alongside startup executive experience as a VP of Software.",
     "credentials": [
       {
         "label": "Google, Microsoft, Amazon",
@@ -82,6 +81,6 @@
     "github": "https://github.com/hadlichlabs",
     "linkedin": "https://www.linkedin.com/company/hadlich-labs",
     "x": "https://x.com/hadlichlabs",
-    "founder": "https://granthadlich.com"
+    "site": "https://granthadlich.com"
   }
 }

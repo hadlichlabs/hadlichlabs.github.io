@@ -48,12 +48,24 @@ function runTests() {
 
   assert.ok(gzipBytes < 20 * 1024, `Estimated wire transfer too large: ${gzipBytes} bytes`);
 
-  for (const banned of ["wsimg.com", "vimeo.com", "recaptcha", "fonts.googleapis.com", "tiktok.com", "prime air", "rockwell collins", "bae systems"]) {
+  for (const banned of [
+    "wsimg.com",
+    "vimeo.com",
+    "recaptcha",
+    "fonts.googleapis.com",
+    "tiktok.com",
+    "prime air",
+    "rockwell collins",
+    "bae systems",
+    "founded by",
+  ]) {
     assert.ok(!html.toLowerCase().includes(banned), `Unexpected content: ${banned}`);
   }
 
   for (const required of [
     "Hadlich Labs",
+    "cutting-edge and agentic high-scale platforms",
+    "safety-critical systems",
     "0-to-1",
     "Security Scanning",
     "LLM",
